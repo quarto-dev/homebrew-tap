@@ -6,23 +6,23 @@ class Q2 < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/quarto-dev/q2/releases/download/v2.0.49/q2-2.0.49-darwin_arm64.tar.gz"
-      sha256 "f60d74f236b0d7e8332d109181a4aadd7a128e5286bda2b193ff750b1f9b4a97"
+      url "https://github.com/quarto-dev/q2/releases/download/v2.0.50/q2-2.0.50-darwin_arm64.tar.gz"
+      sha256 "fbba201ac9a1cfbd6abc64de2e22d648ee41d6ab10ad28acc4db91c009437974"
     end
     on_intel do
-      url "https://github.com/quarto-dev/q2/releases/download/v2.0.49/q2-2.0.49-darwin_amd64.tar.gz"
-      sha256 "16dca2c2e8bd72b222d7fb36919021f32a8f7d5df582d52e3bf831ac290ce2a9"
+      url "https://github.com/quarto-dev/q2/releases/download/v2.0.50/q2-2.0.50-darwin_amd64.tar.gz"
+      sha256 "97965910d5a27e503d55586fabbadb074bcd4d74520dd4ffd4c3670a5aa53782"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/quarto-dev/q2/releases/download/v2.0.49/q2-2.0.49-linux_arm64.tar.gz"
-      sha256 "c9c47e10cfe5f77d5767664e74d889c8df6be9218acac6ff3f98777e5d055980"
+      url "https://github.com/quarto-dev/q2/releases/download/v2.0.50/q2-2.0.50-linux_arm64.tar.gz"
+      sha256 "53802ce18c46195aceb846cfeb82f9a3024cbb13868d3547abc3612f00f4c93d"
     end
     on_intel do
-      url "https://github.com/quarto-dev/q2/releases/download/v2.0.49/q2-2.0.49-linux_amd64.tar.gz"
-      sha256 "d07de3b5f7f60b4b7a6dec59837df1e448e47cdcd809d38629dcf7a7a3556541"
+      url "https://github.com/quarto-dev/q2/releases/download/v2.0.50/q2-2.0.50-linux_amd64.tar.gz"
+      sha256 "d2aa86516b77677e8b946060a5588405583c7756d4bf9f7793d0560a1f2376a5"
     end
   end
 
